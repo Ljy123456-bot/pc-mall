@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>曜市数码商城</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="brand-group">
+          <span class="brand-mark">Y</span>
+          <div>
+            <div class="brand-name">曜市商城</div>
+            <div class="brand-subtitle">PC 端精品数码生活馆</div>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="#hero">首页</a>
+          <a href="#categories">分类</a>
+          <a href="#products">爆款</a>
+          <a href="#brands">品牌馆</a>
+          <a href="#offers">活动</a>
+        </nav>
+        <div class="header-actions">
+          <div class="search-box">
+            <input type="text" placeholder="搜索耳机、键盘、显示器" />
+          </div>
+          <button class="ghost-btn">登录</button>
+          <button class="primary-btn">购物车 3</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">春季焕新季 3.20 - 3.31</div>
+            <h1>为桌面升级一套更有战斗力的装备</h1>
+            <p>
+              精选办公、电竞、影音三大场景装备，补贴直降、24 小时闪送、品牌官方联保，打造更适合 PC
+              用户的数码商城首页体验。
+            </p>
+            <div class="hero-actions">
+              <button class="primary-btn large">立即抢购</button>
+              <button class="ghost-btn large">查看新品</button>
+            </div>
+            <div class="hero-metrics">
+              <div>
+                <strong>1200+</strong>
+                <span>在售单品</span>
+              </div>
+              <div>
+                <strong>80+</strong>
+                <span>合作品牌</span>
+              </div>
+              <div>
+                <strong>4.9</strong>
+                <span>用户综合评分</span>
+              </div>
+            </div>
+          </div>
+          <aside class="hero-panel">
+            <div class="panel-card spotlight">
+              <span class="card-tag">限时直降</span>
+              <h2>27 英寸 4K 显示器</h2>
+              <p>设计办公双模式切换，支持 95% DCI-P3，Type-C 一线连。</p>
+              <div class="price-row">
+                <strong>¥2,699</strong>
+                <span>¥3,299</span>
+              </div>
+            </div>
+            <div class="mini-offers">
+              <div class="panel-card">
+                <span class="card-tag warm">新品</span>
+                <h3>低延迟机械键盘</h3>
+                <p>全键热插拔，三模连接。</p>
+              </div>
+              <div class="panel-card">
+                <span class="card-tag cool">补贴</span>
+                <h3>旗舰降噪耳机</h3>
+                <p>晒单返 200 元券。</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section categories" id="categories">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">场景分类</span>
+              <h2>从桌面到客厅，一站配齐</h2>
+            </div>
+            <a href="#">查看全部分类</a>
+          </div>
+          <div class="category-grid">
+            <article class="category-card">
+              <h3>电竞外设</h3>
+              <p>机械键盘、电竞鼠标、无线耳机、电竞椅</p>
+            </article>
+            <article class="category-card">
+              <h3>办公效率</h3>
+              <p>显示器、扩展坞、人体工学椅、打印设备</p>
+            </article>
+            <article class="category-card">
+              <h3>影音娱乐</h3>
+              <p>音箱、投影、游戏主机、流媒体配件</p>
+            </article>
+            <article class="category-card">
+              <h3>智能家居</h3>
+              <p>摄像头、扫地机、门锁、氛围照明</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section products" id="products">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">今日爆款</span>
+              <h2>热销商品精选</h2>
+            </div>
+            <div class="filter-group">
+              <button class="filter-btn active" data-filter="all">全部</button>
+              <button class="filter-btn" data-filter="office">办公</button>
+              <button class="filter-btn" data-filter="gaming">电竞</button>
+              <button class="filter-btn" data-filter="audio">影音</button>
+            </div>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card" data-category="office">
+              <div class="product-cover cover-one"></div>
+              <span class="product-badge">办公精选</span>
+              <h3>UltraView 32 Pro 显示器</h3>
+              <p>4K 分辨率，Type-C 反向供电，双屏联动更高效。</p>
+              <div class="product-meta">
+                <strong>¥3,499</strong>
+                <button>加入购物车</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="gaming">
+              <div class="product-cover cover-two"></div>
+              <span class="product-badge">电竞热卖</span>
+              <h3>Storm 75 机械键盘</h3>
+              <p>三模连接，Gasket 结构，RGB 氛围灯效。</p>
+              <div class="product-meta">
+                <strong>¥699</strong>
+                <button>加入购物车</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="audio">
+              <div class="product-cover cover-three"></div>
+              <span class="product-badge">音频旗舰</span>
+              <h3>Wave ANC 头戴耳机</h3>
+              <p>自适应降噪，空间音频，续航最长 42 小时。</p>
+              <div class="product-meta">
+                <strong>¥1,899</strong>
+                <button>加入购物车</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="office">
+              <div class="product-cover cover-four"></div>
+              <span class="product-badge">效率工具</span>
+              <h3>DockHub 12 合 1 扩展坞</h3>
+              <p>支持 2 个 4K 输出，千兆网口与高速读卡。</p>
+              <div class="product-meta">
+                <strong>¥459</strong>
+                <button>加入购物车</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="gaming">
+              <div class="product-cover cover-five"></div>
+              <span class="product-badge">高能装备</span>
+              <h3>Falcon 无线游戏鼠标</h3>
+              <p>轻量化机身，原相旗舰传感器，极速回报率。</p>
+              <div class="product-meta">
+                <strong>¥399</strong>
+                <button>加入购物车</button>
+              </div>
+            </article>
+
+            <article class="product-card" data-category="audio">
+              <div class="product-cover cover-six"></div>
+              <span class="product-badge">家庭影院</span>
+              <h3>EchoBar 回音壁音箱</h3>
+              <p>杜比全景声，蓝牙投送，客厅观影更沉浸。</p>
+              <div class="product-meta">
+                <strong>¥2,299</strong>
+                <button>加入购物车</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section offers" id="offers">
+        <div class="container offer-layout">
+          <div class="offer-banner">
+            <span class="eyebrow">超级补贴</span>
+            <h2>以旧换新最高补贴 ¥1200</h2>
+            <p>旧电脑、旧平板、旧耳机均可评估，门店与线上同步参与。</p>
+            <button class="primary-btn">立即估价</button>
+          </div>
+          <div class="offer-list">
+            <article>
+              <h3>新人礼包</h3>
+              <p>注册即领 188 元大额券包</p>
+            </article>
+            <article>
+              <h3>企业采购</h3>
+              <p>支持对公、批量报价与专属客服</p>
+            </article>
+            <article>
+              <h3>分期免息</h3>
+              <p>指定商品最高 24 期免息</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section brands" id="brands">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">品牌馆</span>
+              <h2>合作品牌</h2>
+            </div>
+          </div>
+          <div class="brand-grid">
+            <span>SONIQ</span>
+            <span>HYPERPIX</span>
+            <span>NOVA DESK</span>
+            <span>BLACKWAVE</span>
+            <span>ECHO LAB</span>
+            <span>PIXEL ARC</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <div class="brand-name">曜市商城</div>
+          <p>更懂 PC 用户的数码购物首页模板。</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">关于我们</a>
+          <a href="#">帮助中心</a>
+          <a href="#">售后服务</a>
+          <a href="#">商家入驻</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
